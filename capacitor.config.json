@@ -1,0 +1,8 @@
+{
+  "appId": "com.mustafa.smartmeals",
+  "appName": "بوابة الوجبات الذكية",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
